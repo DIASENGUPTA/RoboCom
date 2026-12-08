@@ -5,7 +5,9 @@ Working repository for RoboCom.
 ## Prerequisites
 
 Isaacsim6.0 with it's conda environment.
+
 Qwen-72B-Instruct (through HuggingFace API key or local installation).
+
 The data is not included due to space constraints. The data can be downloaded from SAGE published dataset and put in data folder of the directory.
 
 ## Running it
