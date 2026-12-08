@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -46 200 306" width="200" height="306"
+     role="img" aria-label="Stick-figure robot walking left, with a question mark above its head">
+
+
+  <rect x="0" y="-46" width="200" height="306" fill="#EEEEEE"/>
+
+
+  <g fill="none" stroke="#E8743B" stroke-width="7"
+     stroke-linecap="round" stroke-linejoin="round">
+    <path d="M86 -26 C86 -40, 114 -40, 114 -26 C114 -16, 100 -16, 100 -4 L100 2"/>
+  </g>
+  <circle cx="100" cy="14" r="4.5" fill="#E8743B"/>
+
+  <g fill="none" stroke="#000000" stroke-width="7"
+     stroke-linecap="round" stroke-linejoin="round">
+
+
+    <path d="M100 58 V40"/>
+
+
+    <rect x="72" y="58" width="56" height="46" rx="13"/>
+
+
+    <path d="M100 104 V174"/>
+
+
+    <path d="M100 126 L122 146 L139 159"/>
+
+
+    <path d="M100 126 L75 142 L57 131"/>
+
+
+    <path d="M100 174 L121 202 L133 229"/>
+    <path d="M133 229 H118"/>
+
+
+    <path d="M100 174 L76 200 L73 229"/>
+    <path d="M73 229 H57"/>
+  </g>
+
+
+  <circle cx="100" cy="36" r="6" fill="#E8743B"/>
+  <circle cx="88"  cy="80" r="5.5" fill="#E8743B"/>
+  <circle cx="112" cy="80" r="5.5" fill="#E8743B"/>
+
+
+  <path d="M24 240 H176" fill="none" stroke="#A4A3A4" stroke-width="4"
+        stroke-linecap="round" stroke-dasharray="2 12"/>
+</svg>

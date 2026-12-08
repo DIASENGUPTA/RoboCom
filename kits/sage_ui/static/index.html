@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAGE Robot Control</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>SAGE <span class="muted">robot control</span></h1>
+  <div class="badges">
+    <span id="source" class="badge">connecting…</span>
+    <span id="mode" class="badge mode">—</span>
+    <span id="clock" class="badge muted">0.0s</span>
+    <span id="conn" class="dot" title="event stream"></span>
+  </div>
+</header>
+
+<main>
+
+  <section id="mapPane" class="pane">
+    <div class="pane-head">
+      <h2>Floor plan</h2>
+      <div class="hint" id="mapHint">Click to set a destination · drag to draw a route</div>
+    </div>
+    <canvas id="map"></canvas>
+    <div class="goalbar" id="goalBar" hidden>
+      <span id="goalText"></span>
+      <span class="spacer"></span>
+      <button id="btnGo" class="primary">Go</button>
+      <button id="btnCancelGoal">Cancel</button>
+    </div>
+    <div class="toolbar">
+      <button id="btnStop" class="danger">Stop</button>
+      <button id="btnUndo">Undo last move</button>
+      <button id="btnClear">Clear route</button>
+    </div>
+  </section>
+
+
+  <div id="right">
+
+    <div id="topRow">
+      <section id="camPane" class="pane">
+        <div class="pane-head"><h2>Robot camera</h2><span class="hint">what the VLM sees</span></div>
+        <div class="shot" data-wait="waiting for the robot camera"><img id="pov" alt=""></div>
+      </section>
+
+      <section id="ctlPane" class="pane">
+        <div class="pane-head"><h2>Autonomy</h2></div>
+        <div class="autonomy" id="autonomy">
+          <label><input type="radio" name="aut" value="auto"><span><b>Autonomous</b><em>Clears obstacles on its own</em></span></label>
+          <label><input type="radio" name="aut" value="proposed" checked><span><b>Proposed</b><em>Asks before moving anything</em></span></label>
+          <label><input type="radio" name="aut" value="manual"><span><b>Manual</b><em>You choose what may be moved</em></span></label>
+        </div>
+
+        <div class="pane-head"><h2>Blocked path</h2><span class="hint" id="propHint">nothing pending</span></div>
+        <div id="proposal" class="proposal empty">The robot has not asked to move anything.</div>
+
+        <div class="pane-head"><h2>Activity</h2></div>
+        <ul id="log" class="log"></ul>
+      </section>
+    </div>
+
+
+    <div id="statusBar">
+      <span class="sb-mode" id="sbMode">—</span>
+      <span class="sb-sep"></span>
+      <span class="sb-where" id="sbWhere">no destination</span>
+      <span class="sb-spacer"></span>
+      <span class="sb-stats" id="stats"></span>
+    </div>
+
+    <section id="tpPane" class="pane">
+      <div class="pane-head">
+        <h2>Third person</h2>
+        <span class="hint" id="tdHint">following robot</span>
+        <label class="seg" title="Third-person camera framing">
+          <select id="selView">
+            <option value="top" selected>Top-down</option>
+            <option value="follow">Chase robot</option>
+            <option value="overview">Whole scene</option>
+          </select>
+        </label>
+      </div>
+      <div class="shot big" data-wait="waiting for the third-person camera">
+        <img id="topdown" alt="">
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<script src="/app.js"></script>
+</body>
+</html>

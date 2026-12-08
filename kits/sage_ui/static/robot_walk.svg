@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 260" width="200" height="260"
+     role="img" aria-label="Stick-figure robot walking, facing right">
+  <style>
+    :root { color-scheme: light dark; }
+    .ink    { stroke: #121820; }
+    .fillink{ fill:   #121820; }
+    .accent { fill:   #E8743B; }
+    .ground { stroke: #A3B0BA; }
+    @media (prefers-color-scheme: dark) {
+      .ink    { stroke: #F2F0EA; }
+      .fillink{ fill:   #F2F0EA; }
+      .ground { stroke: #56626E; }
+    }
+  </style>
+
+  <g class="ink" fill="none" stroke-width="7"
+     stroke-linecap="round" stroke-linejoin="round">
+
+
+    <path d="M100 58 V40"/>
+
+
+    <rect x="72" y="58" width="56" height="46" rx="13"/>
+
+
+    <path d="M100 104 V174"/>
+
+
+    <path d="M100 126 L78 146 L61 159"/>
+
+
+    <path d="M100 126 L125 142 L143 131"/>
+
+
+    <path d="M100 174 L79 202 L67 229"/>
+    <path d="M67 229 H82"/>
+
+
+    <path d="M100 174 L124 200 L127 229"/>
+    <path d="M127 229 H143"/>
+  </g>
+
+
+  <circle class="accent" cx="100" cy="36" r="6"/>
+  <circle class="accent" cx="88"  cy="80" r="5.5"/>
+  <circle class="accent" cx="112" cy="80" r="5.5"/>
+
+
+  <path class="ground" d="M24 240 H176" stroke-width="4"
+        stroke-linecap="round" stroke-dasharray="2 12"/>
+</svg>
